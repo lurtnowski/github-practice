@@ -1,7 +1,0 @@
----
-characters
-------
-
-
-,gn ,ml,nm.
- gatsby
